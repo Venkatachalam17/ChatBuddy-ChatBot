@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "question": "How do I reset my password?",
+    "answer": "Click 'Forgot password' on the sign-in page, enter your account email address, and open the reset link we send you. The link stays valid for 30 minutes for security reasons.",
+    "category": "Account"
+  },
+  {
+    "id": 2,
+    "question": "How do I create a new CloudNote account?",
+    "answer": "Visit the Sign Up page, enter your email address and a strong password, and verify your email using the confirmation message. You can also sign up using Google or GitHub.",
+    "category": "Account"
+  },
+  {
+    "id": 3,
+    "question": "Can I change my registered email address?",
+    "answer": "Yes. Open Settings > Account > Email, enter your new address, and confirm it via the verification email sent to both your old and new inboxes.",
+    "category": "Account"
+  },
+  {
+    "id": 4,
+    "question": "How do I delete my account and personal data?",
+    "answer": "Go to Settings > Account > Danger Zone and choose 'Delete Account'. After confirming with your password, your account is permanently removed within 30 days and you can export your notes first.",
+    "category": "Account"
+  },
+  {
+    "id": 5,
+    "question": "Do you offer a free plan with no credit card required?",
+    "answer": "Yes. Our Free plan includes up to 500 notes, 1 GB of attachments, and sync across two devices with no credit card required.",
+    "category": "Billing"
+  },
+  {
+    "id": 6,
+    "question": "How much does the Pro subscription cost?",
+    "answer": "CloudNote Pro costs $8 per month when billed annually ($96/year) or $10 per month when billed monthly. It unlocks unlimited notes, 50 GB of storage, and version history.",
+    "category": "Billing"
+  },
+  {
+    "id": 7,
+    "question": "How do I cancel my paid subscription?",
+    "answer": "Open Settings > Billing > Manage Plan and select 'Cancel Subscription'. You will keep Pro access until the end of your current billing cycle, and your notes remain intact on the Free plan.",
+    "category": "Billing"
+  },
+  {
+    "id": 8,
+    "question": "What is your refund policy?",
+    "answer": "We offer a full refund within 14 days of your initial Pro purchase or annual renewal. Contact support with your invoice number and we will process it within 5 business days.",
+    "category": "Billing"
+  },
+  {
+    "id": 9,
+    "question": "Which payment methods do you accept?",
+    "answer": "We accept major credit and debit cards (Visa, Mastercard, American Express), Apple Pay, Google Pay, and annual invoice billing for Team plans with 10 or more seats.",
+    "category": "Billing"
+  },
+  {
+    "id": 10,
+    "question": "How do I enable two-factor authentication (2FA)?",
+    "answer": "Navigate to Settings > Security > Two-Factor Authentication and scan the QR code with an authenticator app such as Google Authenticator, Authy, or 1Password. Save your recovery codes in a safe place.",
+    "category": "Security"
+  },
+  {
+    "id": 11,
+    "question": "Are my notes encrypted and secure?",
+    "answer": "Yes. All data is encrypted in transit using TLS 1.3 and at rest using AES-256 encryption. We never sell your data or use your private notes to train external AI models.",
+    "category": "Security"
+  },
+  {
+    "id": 12,
+    "question": "Can I use CloudNote offline when I do not have internet?",
+    "answer": "Yes. Our desktop and mobile apps cache your recent notes locally so you can read and edit offline. Changes sync automatically as soon as your internet connection returns.",
+    "category": "Features"
+  },
+  {
+    "id": 13,
+    "question": "How do I export my notes as Markdown or PDF?",
+    "answer": "Open any note and select the menu icon > Export, then choose Markdown (.md), HTML, or PDF. To export your entire workspace at once, go to Settings > Data > Export All Notes.",
+    "category": "Features"
+  },
+  {
+    "id": 14,
+    "question": "Can I share a note or collaborate with my team?",
+    "answer": "Yes. Click the 'Share' button on any note to invite teammates by email with viewer or editor permissions, or create a read-only public link that you can revoke at any time.",
+    "category": "Features"
+  },
+  {
+    "id": 15,
+    "question": "Does CloudNote support keyboard shortcuts and dark mode?",
+    "answer": "Yes. Toggle dark mode under Settings > Appearance (or press Ctrl+Shift+L / Cmd+Shift+L). Press '?' anywhere in the app to view the full list of keyboard shortcuts.",
+    "category": "Features"
+  },
+  {
+    "id": 16,
+    "question": "Why are my notes not syncing across devices?",
+    "answer": "First check that you are signed into the same account on both devices and have an active internet connection. Next, open Settings > Sync and click 'Force Sync'. If the issue persists, sign out and back in or check our status page.",
+    "category": "Troubleshooting"
+  },
+  {
+    "id": 17,
+    "question": "How do I recover a deleted note?",
+    "answer": "Open the Trash folder in the left sidebar. Deleted notes are kept for 30 days before permanent removal—select the note and click 'Restore' to move it back to its original notebook.",
+    "category": "Troubleshooting"
+  },
+  {
+    "id": 18,
+    "question": "How can I contact customer support?",
+    "answer": "Email us at support@cloudnote.example or use the in-app Help > Contact Support form. Our support team responds Monday through Friday within 24 hours (within 4 hours for Pro and Team plans).",
+    "category": "Support"
+  }
+]
